@@ -1,0 +1,2128 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="description"
+    content="codexa – India's Premier Digital Growth Agency. Web Development, Web Design, Social Media Marketing, Video Editing & Business Automation." />
+  <meta name="keywords"
+    content="digital marketing agency India, web development, UI UX design, social media marketing, video editing, business automation, SEO, codexa" />
+  <title>codexa | Digital Growth Agency – Web Dev, Design & Marketing</title>
+  <link rel="icon" href="assets/logos/favicon_io/android-chrome-512x512.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <!-- CURSOR -->
+  <div id="cursor">
+    <div class="cur-glow"></div>
+    <div class="cur-dot"></div>
+    <div class="cur-ring"></div>
+  </div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <img class="lo-logo" src="assets/logos/codexa-logo.png" alt="Codexa-digital-logo" />
+    <div class="lo-bar">
+      <div class="lo-fill"></div>
+    </div>
+    <div class="lo-text">INITIALIZING · Codexa ·</div>
+  </div>
+
+  <!-- BG -->
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-blobs">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+  </div>
+  <canvas id="pts"></canvas>
+
+  <!-- APP -->
+  <div id="app">
+    <!-- ═══════ NAV ═══════ -->
+    <nav>
+      <div class="nv-logo" onclick="goPage('home')">
+        <img src="assets/logos/codexa-logo.png" alt="codexa Logo" />
+      </div>
+      <div class="nv-links">
+        <a class="nvl on" data-p="home" onclick="
+              goPage('home');
+              return false;
+            " href="#">Home</a>
+        <a class="nvl" data-p="about" onclick="
+              goPage('about');
+              return false;
+            " href="#">About</a>
+        <a class="nvl" data-p="services" onclick="
+              goPage('services');
+              return false;
+            " href="#">Services</a>
+        <a class="nvl" data-p="portfolio" onclick="
+              goPage('portfolio');
+              return false;
+            " href="#">Portfolio</a>
+        <a class="nvl" data-p="contact" onclick="
+              goPage('contact');
+              return false;
+            " href="#">Contact</a>
+        <button class="nv-btn" onclick="goPage('contact')" style="margin-left: 10px">
+          Get Started →
+        </button>
+      </div>
+      <div class="ham" id="ham" onclick="togMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- MOB MENU -->
+    <div class="mob-menu" id="mobMenu">
+      <a class="mbl on" onclick="
+            goPage('home');
+            togMenu();
+            return false;
+          " href="#"><i class="fas fa-house"></i>Home</a>
+      <a class="mbl" onclick="
+            goPage('about');
+            togMenu();
+            return false;
+          " href="#"><i class="fas fa-users"></i>About</a>
+      <a class="mbl" onclick="
+            goPage('services');
+            togMenu();
+            return false;
+          " href="#"><i class="fas fa-bolt"></i>Services</a>
+      <a class="mbl" onclick="
+            goPage('portfolio');
+            togMenu();
+            return false;
+          " href="#"><i class="fas fa-briefcase"></i>Portfolio</a>
+      <a class="mbl" onclick="
+            goPage('contact');
+            togMenu();
+            return false;
+          " href="#"><i class="fas fa-paper-plane"></i>Contact</a>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+   🏠 HOME PAGE
+══════════════════════════════════════════ -->
+    <div id="pg-home" class="page active">
+      <!-- HERO -->
+      <div class="hero">
+        <div class="h-left">
+          <div class="h-tag">
+            <div class="td"></div>
+            INDIA'S PREMIER DIGITAL GROWTH AGENCY
+          </div>
+          <h1 class="h-title">
+            <span class="ht-row"><span class="ht-word ht-w1">WE BUILD</span></span>
+            <span class="ht-row ht-word ht-w3 "><span class="ht-word ht-w2 hl glitch" data-g="BRANDS">BRANDS</span> THAT</span>
+            <span class="ht-row"><span class="ht-word ht-w4 hl">DOMINATE</span></span>
+          </h1>
+          <p class="h-desc">
+            codexa is your end-to-end digital partner — from blazing-fast
+            websites and jaw-dropping designs to SEO, social media, video
+            editing, and AI-powered business automation.
+          </p>
+          <div class="h-actions">
+            <button class="btn-pri" onclick="goPage('services')">
+              <i class="fas fa-rocket"></i> Explore Services
+            </button>
+            <button class="btn-sec" onclick="goPage('portfolio')">
+              <i class="fas fa-play-circle"></i> View Our Work
+            </button>
+          </div>
+          <div class="h-stats">
+            <div class="hst">
+              <div class="n" data-cnt="150">0</div>
+              <div class="l">Projects</div>
+            </div>
+            <div class="hst">
+              <div class="n" data-cnt="98">0</div>
+              <div class="l">% Satisfaction</div>
+            </div>
+            <div class="hst">
+              <div class="n" data-cnt="5">0</div>
+              <div class="l">Years</div>
+            </div>
+            <div class="hst">
+              <div class="n" data-cnt="40">0</div>
+              <div class="l">Clients</div>
+            </div>
+          </div>
+        </div>
+        <div class="h-right">
+          <div class="hv">
+            <div class="hv-badge hvb1">
+              <div class="hvb-ico"><i class="fas fa-code"></i></div>
+              <span>Web Dev</span>
+            </div>
+            <div class="hv-badge hvb2">
+              <div class="hvb-ico"><i class="fas fa-chart-line"></i></div>
+              <span>+340% Growth</span>
+            </div>
+            <div class="hv-badge hvb3">
+              <div class="hvb-ico"><i class="fas fa-video"></i></div>
+              <span>Video Editing</span>
+            </div>
+            <div class="hv-card">
+              <div class="hvc-top">
+                <div class="hvc-dots">
+                  <span class="d1"></span><span class="d2"></span><span class="d3"></span>
+                </div>
+                <div class="hvc-live">GROWTH DASHBOARD</div>
+              </div>
+              <div class="hvc-chart">
+                <svg viewBox="0 0 400 76" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#00d9ff" />
+                      <stop offset="100%" stop-color="#6fff3a" />
+                    </linearGradient>
+                    <linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#00d9ff" stop-opacity=".3" />
+                      <stop offset="100%" stop-color="#00d9ff" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <path fill="url(#lg2)"
+                    d="M0 68C50 55 80 32 120 36 160 40 190 20 230 17 270 14 300 28 340 20 370 14 390 22 400 18L400 76 0 76Z" />
+                  <path fill="none" stroke="url(#lg1)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="500"
+                    stroke-dashoffset="500"
+                    d="M0 68C50 55 80 32 120 36 160 40 190 20 230 17 270 14 300 28 340 20 370 14 390 22 400 18"
+                    style="animation: drawLine 2s var(--ease) 0.8s forwards" />
+                </svg>
+              </div>
+              <div class="hvc-grid">
+                <div class="hvcm">
+                  <div class="mv" id="mv1">340%</div>
+                  <div class="mk">Traffic Boost</div>
+                </div>
+                <div class="hvcm">
+                  <div class="mv" id="mv2">12K</div>
+                  <div class="mk">Followers Added</div>
+                </div>
+                <div class="hvcm">
+                  <div class="mv" id="mv3">₹2.4M</div>
+                  <div class="mk">Revenue Generated</div>
+                </div>
+                <div class="hvcm">
+                  <div class="mv">99</div>
+                  <div class="mk">Lighthouse Score</div>
+                </div>
+              </div>
+              <div class="hvc-prog">
+                <div class="hpb">
+                  <div class="hpb-head">
+                    <span>SEO Performance</span><span>94%</span>
+                  </div>
+                  <div class="hpb-bar">
+                    <div class="hpb-fill" style="width: 94%"></div>
+                  </div>
+                </div>
+                <div class="hpb">
+                  <div class="hpb-head">
+                    <span>Social Engagement</span><span>87%</span>
+                  </div>
+                  <div class="hpb-bar">
+                    <div class="hpb-fill" style="width: 87%; animation-delay: 1.2s"></div>
+                  </div>
+                </div>
+                <div class="hpb">
+                  <div class="hpb-head">
+                    <span>Brand Visibility</span><span>91%</span>
+                  </div>
+                  <div class="hpb-bar">
+                    <div class="hpb-fill" style="width: 91%; animation-delay: 1.4s"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MARQUEE -->
+      <div class="marquee-sec">
+        <div class="marquee-track">
+          <span class="marquee-item"><span class="mi-dot"></span>WEB DEVELOPMENT</span>
+          <span class="marquee-item"><span class="mi-dot"></span>UI/UX DESIGN</span>
+          <span class="marquee-item"><span class="mi-dot"></span>SOCIAL MEDIA MARKETING</span>
+          <span class="marquee-item"><span class="mi-dot"></span>VIDEO EDITING</span>
+          <span class="marquee-item"><span class="mi-dot"></span>BUSINESS AUTOMATION</span>
+          <span class="marquee-item"><span class="mi-dot"></span>SEO & CONTENT</span>
+          <span class="marquee-item"><span class="mi-dot"></span>BRAND IDENTITY</span>
+          <span class="marquee-item"><span class="mi-dot"></span>WEB DEVELOPMENT</span>
+          <span class="marquee-item"><span class="mi-dot"></span>UI/UX DESIGN</span>
+          <span class="marquee-item"><span class="mi-dot"></span>SOCIAL MEDIA MARKETING</span>
+          <span class="marquee-item"><span class="mi-dot"></span>VIDEO EDITING</span>
+          <span class="marquee-item"><span class="mi-dot"></span>BUSINESS AUTOMATION</span>
+          <span class="marquee-item"><span class="mi-dot"></span>SEO & CONTENT</span>
+          <span class="marquee-item"><span class="mi-dot"></span>BRAND IDENTITY</span>
+        </div>
+      </div>
+
+      <!-- SERVICES STRIP -->
+      <div class="services-strip">
+        <div class="srv-inner">
+          <div class="srv-head rev">
+            <div>
+              <div class="sec-tag">
+                <div class="td"></div>
+                WHAT WE DO
+              </div>
+              <h2 class="sec-title">
+                Services Built for<br /><span class="hl">Digital Dominance</span>
+              </h2>
+            </div>
+            <button class="btn-sec" onclick="goPage('services')">
+              View All Services →
+            </button>
+          </div>
+          <div class="srv-cards">
+  <div class="svc rev del1" onclick="goPage('services')">
+    <div class="svc-icon i1"><i class="fa-solid fa-code"></i></div>
+    <h3>WEB DEVELOPMENT</h3>
+    <p>
+      Blazing-fast, SEO-optimized websites built with React, Next.js
+      & Node.js. 99 Lighthouse score guaranteed.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+
+  <div class="svc rev del2" onclick="goPage('services')">
+    <div class="svc-icon i2">
+      <i class="fa-solid fa-paintbrush"></i>
+    </div>
+    <h3>WEB DESIGN</h3>
+    <p>
+      Pixel-perfect UI/UX grounded in user psychology and conversion
+      science. Designs that convert visitors into customers.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+
+  <div class="svc rev del3" onclick="goPage('services')">
+    <div class="svc-icon i3"><i class="fa-solid fa-hashtag"></i></div>
+    <h3>SOCIAL MEDIA</h3>
+    <p>
+      Strategic content and paid campaigns that build real
+      communities and turn followers into paying customers.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+
+  <div class="svc rev del1" onclick="goPage('services')">
+    <div class="svc-icon i4"><i class="fa-solid fa-video"></i></div>
+    <h3>VIDEO EDITING</h3>
+    <p>
+      Compelling reels, brand films and motion graphics that
+      captivate audiences and drive engagement across platforms.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+
+  <div class="svc rev del2" onclick="goPage('services')">
+    <div class="svc-icon i5"><i class="fa-solid fa-robot"></i></div>
+    <h3>BUSINESS AUTOMATION</h3>
+    <p>
+      AI-powered workflows, CRM automation and custom bots that run
+      your business on autopilot — 24/7.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+
+  <div class="svc rev del3" onclick="goPage('services')">
+    <div class="svc-icon i6"><i class="fa-solid fa-magnifying-glass"></i></div>
+    <h3>SEO & CONTENT</h3>
+    <p>
+      Technical SEO, authoritative content and high-DA backlinks for
+      unstoppable organic rankings and traffic.
+    </p>
+    <span class="svc-arrow">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+  </div>
+</div>
+        </div>
+      </div>
+
+      <!-- ABOUT STRIP -->
+      <div class="about-strip">
+        <div class="ab-inner">
+          <div class="ab-img-wrap rev">
+            <img class="ab-img" src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=700&q=80"
+              alt="codexa Team" />
+            <div class="ab-img-border"></div>
+            <div class="ab-float">
+              <div class="fn">5+</div>
+              <div class="ft">Years of Excellence</div>
+            </div>
+          </div>
+          <div class="ab-content rev del2">
+            <div class="sec-tag" style="width: fit-content">
+              <div class="td"></div>
+              WHO WE ARE
+            </div>
+            <h2 class="sec-title">
+              Born <span class="hl">Digital</span>,<br />Built for
+              <span class="hl">Growth</span>
+            </h2>
+            <p>
+              codexa was founded on one belief: every business deserves a
+              digital presence that truly performs. We combine engineering
+              precision, creative design, and data intelligence to build
+              brands that don't just exist online — they dominate.
+            </p>
+            <div class="ticks">
+              <div class="tick">
+                <div class="tick-ico"><i class="fas fa-check"></i></div>
+                Results-First Mindset
+              </div>
+              <div class="tick">
+                <div class="tick-ico"><i class="fas fa-check"></i></div>
+                Transparent Reporting
+              </div>
+              <div class="tick">
+                <div class="tick-ico"><i class="fas fa-check"></i></div>
+                AI-Powered Strategies
+              </div>
+              <div class="tick">
+                <div class="tick-ico"><i class="fas fa-check"></i></div>
+                On-Time Delivery
+              </div>
+            </div>
+            <div style="margin-top: 8px">
+              <button class="btn-pri" onclick="goPage('about')">
+                <i class="fas fa-users"></i> Meet Our Team
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATS -->
+      <div class="stats-sec">
+        <div class="sec-inner">
+          <div class="stats-inner rev">
+            <div class="stat-item">
+              <div class="sn" data-cnt2="10">0+</div>
+              <div class="sl">Projects Delivered</div>
+              <div class="sd">
+                From startups to enterprises — we've built it all.
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="sn" data-cnt2="98">0%</div>
+              <div class="sl">Client Satisfaction</div>
+              <div class="sd">
+                Our clients keep coming back — and sending referrals.
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="sn" data-cnt2="100">0%</div>
+              <div class="sl">Avg Traffic Boost</div>
+              <div class="sd">
+                Measurable organic growth from our SEO playbook.
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="sn" data-cnt2="10">0+</div>
+              <div class="sl">Global Clients</div>
+              <div class="sd">Brands across India, UAE, UK and beyond.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO STRIP -->
+      <div class="port-strip">
+        <div class="port-inner">
+          <div class="port-head rev">
+            <div>
+              <div class="sec-tag">
+                <div class="td"></div>
+                OUR WORK
+              </div>
+              <h2 class="sec-title">
+                Projects That<br /><span class="hl">Speak Volumes</span>
+              </h2>
+            </div>
+            <button class="btn-sec" onclick="goPage('portfolio')">
+              View All Projects →
+            </button>
+          </div>
+          <div class="port-grid">
+  
+  <!-- Project 1 -->
+  <div class="pc2 rev del1">
+    <div class="pc2-img">
+      <img src="assets/projects/mcelite.jpg" alt="MC Elite Management Website Design" />
+      <div class="pc2-overlay">
+        <div class="pc2-acts">
+          <div class="pc2-act"><i class="fas fa-eye"></i></div>
+          <a href="https://www.mcelitemanagement.com/" target="_blank">
+            <div class="pc2-act">
+              <i class="fas fa-external-link-alt"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="pc2-body">
+      <div class="pc2-cat">WEB DEVELOPMENT</div>
+      <h4>MC Elite Management</h4>
+      <p>Developed a high-converting business website with optimized UI/UX</p>
+    </div>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="pc2 rev del2">
+    <div class="pc2-img">
+      <img src="assets/projects/jss.jpg" alt="Jash LLC Social Media Growth Campaign" />
+      <div class="pc2-overlay">
+        <div class="pc2-acts">
+          <div class="pc2-act"><i class="fas fa-eye"></i></div>
+          <a href="https://www.jashllc.com/" target="_blank">
+            <div class="pc2-act">
+              <i class="fas fa-external-link-alt"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="pc2-body">
+  <div class="pc2-cat">WEB DEVELOPMENT</div>
+  <h4>Jash LLC</h4>
+  <p>Built a modern, conversion-focused website to enhance brand credibility and online presence</p>
+</div>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="pc2 rev del3">
+    <div class="pc2-img">
+      <img src="assets/projects/ema.jpg" alt="Dr Emma Kim Dental Brand Identity Design" />
+      <div class="pc2-overlay">
+        <div class="pc2-acts">
+          <div class="pc2-act"><i class="fas fa-eye"></i></div>
+          <a href="https://dremmakim.com/" target="_blank">
+            <div class="pc2-act">
+              <i class="fas fa-external-link-alt"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="pc2-body">
+      <div class="pc2-cat">BRAND DESIGN</div>
+      <h4>Dr. Emma Kim</h4>
+      <p>Created a complete modern dental brand identity and visual system</p>
+    </div>
+  </div>
+
+</div>
+        </div>
+      </div>
+
+      <!-- TESTIMONIALS -->
+      <div class="testi-sec">
+        <div class="testi-inner sec-inner">
+          <div class="rev" style="text-align: center; margin-bottom: 48px">
+            <div class="sec-tag" style="margin: 0 auto 12px; display: inline-flex">
+              <div class="td"></div>
+              CLIENT LOVE
+            </div>
+            <h2 class="sec-title">
+              What Our <span class="hl">Clients Say</span>
+            </h2>
+          </div>
+          <div class="testi-grid">
+  <div class="tcard rev del1">
+    <div class="tcard-stars">
+      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+      <i class="fas fa-star"></i><i class="fas fa-star"></i>
+    </div>
+    <p>
+      "codexa transformed our online presence completely. Our
+      website traffic tripled in just 3 months and our leads have
+      never been higher. Truly exceptional work!"
+    </p>
+    <div class="tcard-author">
+      <img class="tca-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80"
+        alt="Client" />
+      <div>
+        <div class="tca-name">Michael Anderson</div>
+        <div class="tca-role">CEO, BrightWave Solutions</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard rev del2">
+    <div class="tcard-stars">
+      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+      <i class="fas fa-star"></i><i class="fas fa-star"></i>
+    </div>
+    <p>
+      "The social media strategy codexa built for us grew our
+      Instagram from 2K to 14K followers in 2 months. ROI was
+      incredible. I'd highly recommend them to any business."
+    </p>
+    <div class="tcard-author">
+      <img class="tca-img" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80"
+        alt="Client" />
+      <div>
+        <div class="tca-name">Emily Johnson</div>
+        <div class="tca-role">Founder, NorthPeak Organics</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard rev del3">
+    <div class="tcard-stars">
+      <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+      <i class="fas fa-star"></i><i class="fas fa-star"></i>
+    </div>
+    <p>
+      "Outstanding web development team. They delivered a complex
+      SaaS dashboard on time with flawless performance. The
+      Lighthouse score is 99! Will work with them again."
+    </p>
+    <div class="tcard-author">
+      <img class="tca-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&q=80"
+        alt="Client" />
+      <div>
+        <div class="tca-name">David Thompson</div>
+        <div class="tca-role">CTO, CloudMatrix Labs</div>
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-sec">
+        <div class="sec-inner">
+          <div class="cta-inner rev">
+            <div class="cta-circ cc1"></div>
+            <div class="cta-circ cc2"></div>
+            <div class="cta-circ cc3"></div>
+            <h2>
+              Ready to <span class="hl">Dominate</span><br />Your Market?
+            </h2>
+            <p>
+              Join 40+ brands that have accelerated their growth with codexa.
+              Free strategy call — no commitment required.
+            </p>
+            <div class="cta-btns">
+              <button class="btn-pri" onclick="goPage('contact')">
+                <i class="fas fa-paper-plane"></i> Start Free Consultation
+              </button>
+              <button class="btn-sec" onclick="goPage('services')">
+                <i class="fas fa-bolt"></i> Explore Services
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="ft-brand-logo">
+               <img src="assets/logos/codexa-logo.png" alt="codexa" />
+            </div>
+            <p class="ft-desc">
+              India's premier digital growth agency — building brands that
+              dominate the digital world through innovation, creativity and
+              data-driven strategy.
+            </p>
+            <div class="ft-soc">
+              <a class="fts" href="#"><i class="fab fa-instagram"></i></a>
+              <a class="fts" href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a class="fts" href="#"><i class="fab fa-twitter"></i></a>
+              <a class="fts" href="#"><i class="fab fa-youtube"></i></a>
+              
+            </div>
+          </div>
+          <div class="ft-col">
+            <h5>Services</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Development</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Design</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Social Media Marketing</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Video Editing</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Business Automation</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">SEO & Content</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Company</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('about');
+                      return false;
+                    ">About Us</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('portfolio');
+                      return false;
+                    ">Portfolio</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    ">Contact</a>
+              </li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="mailto:kvikrant543@gmail.com"><i class="fas fa-envelope"
+                    style="width: 14px; color: var(--c1); margin-right: 2px"></i>kvikrant543@gmail.com</a>
+              </li>
+              <li>
+                <a href="tel:+919876543210"><i class="fas fa-phone"
+                    style="width: 14px; color: var(--c1); margin-right: 2px"></i>+91 98765 43210</a>
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-map-marker-alt"
+                    style="width: 14px; color: var(--c1); margin-right: 2px"></i>Uttrakhand, India</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    "><i class="fas fa-calendar" style="width: 14px; color: var(--c1); margin-right: 2px"></i>Book Free
+                  Call</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-bottom">
+          <p class="ft-copy">
+            ©2026 Codexa-Digital · ALL RIGHTS RESERVED · CRAFTING DIGITAL EXCELLENCE
+            🚀
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+   ℹ️ ABOUT PAGE
+══════════════════════════════════════════ -->
+    <div id="pg-about" class="page">
+      <div class="pg-hero">
+        <div class="sec-tag" style="margin: 0 auto 14px; display: inline-flex">
+          <div class="td"></div>
+          WHO WE ARE
+        </div>
+        <h1 class="pg-h">
+          Born <span class="hl">Digital</span>,<br />Built for
+          <span class="hl">Growth</span>
+        </h1>
+        <p class="pg-s">
+          We're a squad of creative developers, strategists and growth hackers
+          obsessed with turning ideas into digital empires.
+        </p>
+      </div>
+      <div class="about-main">
+        <div class="ab-img-wrap rev">
+          <img class="ab-img" src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=700&q=80"
+            alt="codexa Team" />
+          <div class="ab-img-border"></div>
+          <div class="ab-float">
+            <div class="fn">10+</div>
+            <div class="ft">Projects Delivered</div>
+          </div>
+        </div>
+        <div class="ab-content rev del2">
+          <div class="sec-tag" style="width: fit-content">
+            <div class="td"></div>
+            OUR STORY
+          </div>
+          <h2 class="sec-title">
+            The <span class="hl">codexa</span><br />Difference
+          </h2>
+          <p>
+            codexa was built on one conviction: every business deserves a
+            digital presence that truly performs. We combine engineering
+            precision, creative intuition, and data intelligence to build
+            brands that dominate.
+          </p>
+          <p style="margin-top: 6px">
+            From bold startups needing their first website to established
+            brands craving a digital overhaul — our team has the expertise and
+            relentless drive to deliver results that matter.
+          </p>
+          <div class="ticks">
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              Results-First Mindset
+            </div>
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              Transparent Reporting
+            </div>
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              AI-Powered Strategies
+            </div>
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              On-Time Delivery
+            </div>
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              SEO-First Approach
+            </div>
+            <div class="tick">
+              <div class="tick-ico"><i class="fas fa-check"></i></div>
+              100% Custom Solutions
+            </div>
+          </div>
+          <div>
+            <button class="btn-pri" onclick="goPage('contact')">
+              <i class="fas fa-handshake"></i> Work With Us
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="val-sec">
+        <div class="val-inner">
+          <div class="rev" style="text-align: center">
+            <div class="sec-tag" style="display: inline-flex; margin-bottom: 12px">
+              <div class="td"></div>
+              CORE VALUES
+            </div>
+            <h2 class="sec-title">
+              What Makes Us <span class="hl">Different</span>
+            </h2>
+          </div>
+          <div class="val-grid">
+            <div class="vc rev del1">
+              <div class="vc-ico"><i class="fas fa-bolt"></i></div>
+              <h4>SPEED</h4>
+              <p>
+                Lightning-fast delivery without compromising quality or
+                detail.
+              </p>
+            </div>
+            <div class="vc rev del2">
+              <div class="vc-ico"><i class="fas fa-gem"></i></div>
+              <h4>QUALITY</h4>
+              <p>
+                Every pixel, every line of code crafted with obsessive
+                attention to detail.
+              </p>
+            </div>
+            <div class="vc rev del3">
+              <div class="vc-ico"><i class="fas fa-chart-bar"></i></div>
+              <h4>RESULTS</h4>
+              <p>
+                We measure success in your growth, not just in deliverables.
+              </p>
+            </div>
+            <div class="vc rev del4">
+              <div class="vc-ico"><i class="fas fa-lightbulb"></i></div>
+              <h4>INNOVATION</h4>
+              <p>
+                Pushing boundaries with the latest technologies and creative
+                thinking.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="team-sec2">
+        <div class="team-inner">
+          <div class="rev" style="text-align: center">
+            <div class="sec-tag" style="display: inline-flex; margin-bottom: 12px">
+              <div class="td"></div>
+              THE TEAM
+            </div>
+            <h2 class="sec-title">
+              Meet the <span class="hl">Experts</span>
+            </h2>
+          </div>
+          <div class="team-grid2">
+            <div class="tc rev del1">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="CEO" />
+              <div class="tc-info">
+                <h4>Vikrant Kumar</h4>
+                <div class="tc-role">Founder & CEO</div>
+                <div class="tc-soc">
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="tc rev del2">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80" alt="Creative" />
+              <div class="tc-info">
+                <h4>Vishakha Singh</h4>
+                <div class="tc-role">Creative Director</div>
+                <div class="tc-soc">
+                  <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="tc rev del3">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Dev" />
+              <div class="tc-info">
+                <h4>Anit Baliyan</h4>
+                <div class="tc-role">Lead Developer</div>
+                <div class="tc-soc">
+                  <a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="tc rev del4">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Marketing" />
+              <div class="tc-info">
+                <h4>Badal Singh</h4>
+                <div class="tc-role">Marketing Lead</div>
+                <div class="tc-soc">
+                  <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="ft-brand-logo">
+              <img src="assets/logos/codexa-logo.png" alt="codexa" />
+            </div>
+            <p class="ft-desc">
+              India's premier digital growth agency — building brands that
+              dominate.
+            </p>
+            <div class="ft-soc">
+              <a class="fts" href="#"><i class="fab fa-instagram"></i></a><a class="fts" href="#"><i
+                  class="fab fa-linkedin-in"></i></a><a class="fts" href="#"><i class="fab fa-twitter"></i></a><a
+                class="fts" href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="ft-col">
+            <h5>Services</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Development</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Design</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Social Media</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Video Editing</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Automation</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Company</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('about');
+                      return false;
+                    ">About Us</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('portfolio');
+                      return false;
+                    ">Portfolio</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    ">Contact</a>
+              </li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="mailto:kvikrant543@gmail.com">kvikrant543@gmail.com</a>
+              </li>
+              <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+              <li><a href="#">Uttrakhand, India</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-bottom">
+          <p class="ft-copy">©2026 Codexa-Digital · ALL RIGHTS RESERVED</p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+   ⚡ SERVICES PAGE
+══════════════════════════════════════════ -->
+    <div id="pg-services" class="page">
+      <div class="pg-hero">
+        <div class="sec-tag" style="margin: 0 auto 14px; display: inline-flex">
+          <div class="td"></div>
+          WHAT WE DO
+        </div>
+        <h1 class="pg-h">
+          Services Built for<br /><span class="hl">Digital Dominance</span>
+        </h1>
+        <p class="pg-s">
+          End-to-end digital solutions engineered to maximize your visibility,
+          captivate your audience, and convert leads into loyal revenue.
+        </p>
+      </div>
+      <div class="srv-full">
+        <div class="srv-full-inner">
+          <div class="srv-full-grid">
+            <div class="svc rev del1" onclick="goPage('contact')">
+              <div class="svc-icon i1"><i class="fas fa-code"></i></div>
+              <h3>WEB DEVELOPMENT</h3>
+              <p>
+                Blazing-fast, SEO-optimized websites and web apps built with
+                cutting-edge stacks. Performance is our baseline, not our
+                ceiling.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>React, Next.js & Node.js
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>99 Lighthouse Score
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>E-Commerce & SaaS
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+            <div class="svc rev del2" onclick="goPage('contact')">
+              <div class="svc-icon i2">
+                <i class="fas fa-paint-brush"></i>
+              </div>
+              <h3>WEB DESIGN</h3>
+              <p>
+                Pixel-perfect UI/UX that tells your story and converts.
+                Grounded in user psychology with a distinctive aesthetic eye.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Figma & Adobe XD
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Mobile-First Design
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Brand Identity & CRO
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+            <div class="svc rev del3" onclick="goPage('contact')">
+              <div class="svc-icon i3"><i class="fas fa-hashtag"></i></div>
+              <h3>SOCIAL MEDIA MARKETING</h3>
+              <p>
+                Strategic social management that builds real communities and
+                turns followers into paying customers across all platforms.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Instagram & Meta Ads
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Content Strategy
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Influencer Campaigns
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+            <div class="svc rev del1" onclick="goPage('contact')">
+              <div class="svc-icon i4"><i class="fas fa-video"></i></div>
+              <h3>VIDEO EDITING</h3>
+              <p>
+                Compelling video content that captivates and converts — from
+                viral reels to polished brand films, every frame matters.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Reels & Short-Form
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Motion Graphics
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Corporate Videos
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+            <div class="svc rev del2" onclick="goPage('contact')">
+              <div class="svc-icon i5"><i class="fas fa-robot"></i></div>
+              <h3>BUSINESS AUTOMATION</h3>
+              <p>
+                Eliminate repetitive tasks and scale with smart automation.
+                AI-powered workflows that run your business on autopilot 24/7.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>CRM & Email Automation
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>AI Chatbot Development
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Zapier & Make Flows
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+            <div class="svc rev del3" onclick="goPage('contact')" style="
+                  border-color: rgba(0, 217, 255, 0.2);
+                  background: linear-gradient(
+                    135deg,
+                    rgba(0, 217, 255, 0.05),
+                    rgba(111, 255, 58, 0.03)
+                  );
+                ">
+              <div class="svc-icon i6"><i class="fas fa-search"></i></div>
+              <h3>SEO & CONTENT</h3>
+              <p>
+                Dominate search rankings with proven SEO methodology.
+                Technical excellence meets AI-powered content for unstoppable
+                organic growth.
+              </p>
+              <ul style="
+                    list-style: none;
+                    margin-top: 10px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  ">
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>Technical SEO Audit
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>AI Content Strategy
+                </li>
+                <li style="
+                      font-size: 0.78rem;
+                      color: var(--muted);
+                      display: flex;
+                      align-items: center;
+                      gap: 7px;
+                    ">
+                  <span style="
+                        width: 4px;
+                        height: 4px;
+                        border-radius: 50%;
+                        background: var(--grad);
+                        flex-shrink: 0;
+                        display: block;
+                      "></span>High-DA Backlinks
+                </li>
+              </ul>
+              <span class="svc-arrow">Get Quote <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="proc-sec">
+        <div class="proc-inner">
+          <div class="rev" style="text-align: center">
+            <div class="sec-tag" style="display: inline-flex; margin-bottom: 12px">
+              <div class="td"></div>
+              HOW WE WORK
+            </div>
+            <h2 class="sec-title">Our <span class="hl">Process</span></h2>
+          </div>
+          <div class="proc-wrap">
+            <div class="pw rev del1">
+              <div class="pw-n">01</div>
+              <h4>DISCOVER</h4>
+              <p>
+                Deep dive into your business goals, audience & competitive
+                landscape to build a solid foundation.
+              </p>
+            </div>
+            <div class="pw rev del2">
+              <div class="pw-n">02</div>
+              <h4>STRATEGIZE</h4>
+              <p>
+                Data-driven roadmap tailored precisely to your growth
+                objectives and budget.
+              </p>
+            </div>
+            <div class="pw rev del3">
+              <div class="pw-n">03</div>
+              <h4>EXECUTE</h4>
+              <p>
+                Expert team executes with precision — on time, on budget,
+                beyond expectations.
+              </p>
+            </div>
+            <div class="pw rev del4">
+              <div class="pw-n">04</div>
+              <h4>OPTIMIZE</h4>
+              <p>
+                Continuous A/B testing and iteration to maximize ROI and scale
+                results.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="ft-brand-logo">
+              <img src="assets/logos/codexa-logo.png" alt="codexa" />
+            </div>
+            <p class="ft-desc">
+              India's premier digital growth agency — building brands that
+              dominate.
+            </p>
+            <div class="ft-soc">
+              <a class="fts" href="#"><i class="fab fa-instagram"></i></a><a class="fts" href="#"><i
+                  class="fab fa-linkedin-in"></i></a><a class="fts" href="#"><i class="fab fa-twitter"></i></a><a
+                class="fts" href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="ft-col">
+            <h5>Services</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Development</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Design</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Social Media</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Video Editing</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Automation</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Company</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('about');
+                      return false;
+                    ">About Us</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('portfolio');
+                      return false;
+                    ">Portfolio</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    ">Contact</a>
+              </li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="mailto:kvikrant543@gmail.com">kvikrant543@gmail.com</a>
+              </li>
+              <li><a href="#">+91 98765 43210</a></li>
+              <li><a href="#">Uttrakhand, India</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-bottom">
+          <p class="ft-copy">©2026 Codexa-Digital · ALL RIGHTS RESERVED</p>
+
+        </div>
+      </footer>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+   💼 PORTFOLIO PAGE
+══════════════════════════════════════════ -->
+    <div id="pg-portfolio" class="page">
+      <div class="pg-hero">
+        <div class="sec-tag" style="margin: 0 auto 14px; display: inline-flex">
+          <div class="td"></div>
+          OUR WORK
+        </div>
+        <h1 class="pg-h">
+          Projects That<br /><span class="hl">Speak Volumes</span>
+        </h1>
+        <p class="pg-s">
+          Real results for real businesses. A glimpse of the digital
+          transformations we've powered across industries.
+        </p>
+      </div>
+      <div class="pf-filters">
+        <button class="pfb on" onclick="pfFilter('all', this)">
+          All Projects
+        </button>
+        <button class="pfb" onclick="pfFilter('web', this)">Web Dev/Design</button>
+        <!-- <button class="pfb" onclick="pfFilter('design', this)">Design</button> -->
+        <button class="pfb" onclick="pfFilter('shopify', this)">Shopify</button>
+        <button class="pfb" onclick="pfFilter('commerce', this)">E-commerce</button>
+      </div>
+      <div class="pf-full">
+        <div class="pf-full-inner">
+          <div class="pf-grid" id="pfGrid">
+            <div class="pc2 rev" data-cat="shopify">
+              <div class="pc2-img">
+                <a href="https://superexerciseband.com/" target="_blank">
+                 <img src="assets/projects/superexercise.png" alt="e-commerce" />
+               </a>
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://superexerciseband.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Shopify</div>
+                <h4>Superexercise</h4>
+              </div>
+            </div>
+            <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+               <a href="https://www.circleoakrehabilitation.com/" target="_blank">
+                 <img src="assets/projects/circleoak.png" alt="Informative" />
+               </a>
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://www.circleoakrehabilitation.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Wix Studio</div>
+                <h4>circleoakrehabilitation</h4>
+              </div>
+            </div>
+            <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+                 <a href="https://akpalliance.com/" target="_blank">
+                 <img src="assets/projects/akpalliance.png" alt="Informative" />
+               </a>
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://akpalliance.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat"></div>
+                <div class="pc2-cat">WEB DEVELOPMENT/DESIGN</div>
+                <h4>AKP Alliance</h4>
+              </div>
+            </div>
+            <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+               <a href="https://safesender.ai/" target="_blank">
+                 <img src="assets/projects/safesender.png" alt="Informative" />
+               </a>
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-play"></i></div>
+                   <a href="https://safesender.ai/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">WEB DEVELOPMENT/DESIGN</div>
+                <h4>Safe Sender</h4>
+              </div>
+            </div>
+            <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+               <a href="https://www.mcelitemanagement.com/" target="_blank">
+                 <img src="assets/projects/mcelite.jpg" alt="Informative" />
+               </a>
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://www.mcelitemanagement.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">WEB DEVELOPMENT/DESIGN</div>
+                <h4>Mcelitemanagement Wix</h4>
+              </div>
+            </div>
+            <div class="pc2 rev" data-cat="commerce">
+              <div class="pc2-img">
+                <a href="http://gonishmarket.com/" target="_blank">
+              <img src="assets/projects/gonish.png" alt="woo-commerce" />
+                </a> 
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="http://gonishmarket.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Woo-commerce</div>
+                <h4>Gonish Market</h4>
+              </div>
+            </div>
+            <!-- ******7***** -->
+              <div class="pc2 rev" data-cat="commerce">
+              <div class="pc2-img">
+                <a href="https://playhaus.uk/" target="_blank">
+              <img src="assets/projects/playhaus.png" alt="e-commerce" />
+                </a> 
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://playhaus.uk/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Woo-commerce</div>
+                <h4>Playhaus Market</h4>
+              </div>
+            </div>
+            <!-- ******8***** -->
+              <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+                <a href="https://www.supplychainexperts.ai/" target="_blank">
+              <img src="assets/projects/supplychain.png" alt="informative" />
+                </a> 
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://www.supplychainexperts.ai/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Web Flow</div>
+                <h4>SupplyChain Business</h4>
+              </div>
+            </div>
+            <!-- ******9***** -->
+              <div class="pc2 rev" data-cat="web">
+              <div class="pc2-img">
+                <a href="https://dremmakim.com/" target="_blank">
+              <img src="assets/projects/ema.jpg" alt="dental" />
+                </a> 
+                <div class="pc2-overlay">
+                  <div class="pc2-acts">
+                    <div class="pc2-act"><i class="fas fa-eye"></i></div>
+                    <a href="https://dremmakim.com/" target="_blank">
+                      <div class="pc2-act">
+                      <i class="fas fa-external-link-alt"></i>
+                    </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="pc2-body">
+                <div class="pc2-cat">Woo-commerce</div>
+                <h4>Gonish Market</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer>
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="ft-brand-logo">
+              <img src="assets/logos/codexa-logo.png" alt="codexa" />
+            </div>
+            <p class="ft-desc">
+              India's premier digital growth agency — building brands that
+              dominate.
+            </p>
+            <div class="ft-soc">
+              <a class="fts" href="#"><i class="fab fa-instagram"></i></a><a class="fts" href="#"><i
+                  class="fab fa-linkedin-in"></i></a><a class="fts" href="#"><i class="fab fa-twitter"></i></a><a
+                class="fts" href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="ft-col">
+            <h5>Services</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Development</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Design</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Social Media</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Video Editing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Company</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('about');
+                      return false;
+                    ">About Us</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('portfolio');
+                      return false;
+                    ">Portfolio</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    ">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="mailto:kvikrant543@gmail.com">kvikrant543@gmail.com</a>
+              </li>
+              <li><a href="#">+91 98765 43210</a></li>
+              <li><a href="#">Uttrakhand, India</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-bottom">
+          <p class="ft-copy">© 2026 Codexa-Digital · ALL RIGHTS RESERVED</p>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+   📩 CONTACT PAGE
+══════════════════════════════════════════ -->
+    <div id="pg-contact" class="page">
+      <div class="pg-hero">
+        <div class="sec-tag" style="margin: 0 auto 14px; display: inline-flex">
+          <div class="td"></div>
+          LET'S TALK
+        </div>
+        <h1 class="pg-h">Ready to <span class="hl">Grow?</span></h1>
+        <p class="pg-s">
+          Tell us about your vision — we'll bring the strategy, technology and
+          creativity to make it unstoppable. Free consultation, no strings
+          attached.
+        </p>
+      </div>
+      <div class="cont-wrap">
+        <div class="ci rev">
+          <div>
+            <h3>Let's Build Something <span class="hl">Remarkable</span></h3>
+            <p class="ci-desc" style="margin-top: 10px">
+              Whether you're launching fresh, scaling up, or automating ops —
+              codexa is the partner built for your ambition.
+            </p>
+          </div>
+          <div class="ci-method">
+            <div class="cim-ico a"><i class="fas fa-envelope"></i></div>
+            <div class="cim-txt">
+              <div class="cl">EMAIL</div>
+              <div class="cv"><a href="mailto:kvikrant543@gmail.com">kvikrant543@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="ci-method">
+            <div class="cim-ico b"><i class="fas fa-phone"></i></div>
+            <div class="cim-txt">
+              <div class="cl">PHONE</div>
+              <div class="cv"><a href="tel:+919058656557">+919058656557</a></div>
+            </div>
+          </div>
+          <div class="ci-method">
+            <div class="cim-ico c"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="cim-txt">
+              <div class="cl">LOCATION</div>
+              <div class="cv">Uttrakhand, India 🇮🇳</div>
+            </div>
+          </div>
+          <div>
+            <p style="
+                  font-family: var(--fm);
+                  font-size: 0.65rem;
+                  color: var(--muted);
+                  letter-spacing: 0.08em;
+                  text-transform: uppercase;
+                  margin-bottom: 10px;
+                ">
+              Follow Us
+            </p>
+            <div class="ci-soc">
+              <a class="cs" href="https://www.instagram.com/vikrant_singh_1_4_3/"><i class="fab fa-instagram"></i></a>
+              <a class="cs" href="https://www.linkedin.com/in/vikrant-kumar-585a57181/"><i class="fab fa-linkedin-in"></i></a>
+              <a class="cs" href="https://www.youtube.com/@vikrantkumar7976"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="cf rev del2">
+          <h3>Send a Message</h3>
+          <div id="cfInner">
+  <div class="f-row2">
+    <div class="fg">
+      <label>First Name</label>
+      <input type="text" placeholder="John" name="first_name" required />
+    </div>
+    <div class="fg">
+      <label>Last Name</label>
+      <input type="text" placeholder="Doe" name="last_name" />
+    </div>
+  </div>
+  <div class="f-row2">
+    <div class="fg">
+      <label>Email</label>
+      <input type="email" placeholder="john12@brand.com" name="email" required />
+    </div>
+    <div class="fg">
+      <label>Phone</label>
+      <input type="tel" placeholder="+91 9876543210" name="phone" required />
+    </div>
+  </div>
+  <div class="fg">
+    <label>Service Needed</label>
+    <select name="service" required>
+      <option value="">Choose a service...</option>
+      <option>Web Development</option>
+      <option>Web Design</option>
+      <option>Social Media Marketing</option>
+      <option>Video Editing</option>
+      <option>Business Automation</option>
+      <option>SEO & Content</option>
+      <option>Full Digital Package</option>
+    </select>
+  </div>
+  <div class="fg">
+    <label>Budget Range</label>
+    <select name="budget">
+      <option value="">Select range...</option>
+      <option>Under $350</option>
+      <option>$350 – $500</option>
+      <option>$500 – $700</option>
+      <option>$700 – $1,000</option>
+      <option>$15,00+</option>
+    </select>
+  </div>
+  <div class="fg">
+    <label>Project Details</label>
+    <textarea placeholder="Describe your goals..." name="project_details"></textarea>
+  </div>
+  <button class="fsub" type="button" onclick="sendForm()">
+    <i class="fas fa-paper-plane"></i> Send Message — It's Free
+  </button>
+</div>
+
+<div class="f-ok" id="fOk" style="display:none;">
+  <div class="f-ok-ico">✓</div>
+  <h4>Message Received! 🎉</h4>
+  <p>We'll craft a custom proposal and reach out within 24 hours. Check your inbox!</p>
+</div>
+        </div>
+      </div>
+      <div class="map-cont rev">
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.8!2d77.0688975!3d28.5272803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000"
+            allowfullscreen loading="lazy" title="codexa-Uttrakhand"></iframe>
+        </div>
+      </div>
+      <footer>
+        <div class="ft-top">
+          <div class="ft-brand">
+            <div class="ft-brand-logo">
+               <img src="assets/logos/codexa-logo.png" alt="codexa" />
+            </div>
+            <p class="ft-desc">
+              India's premier digital growth agency — building brands that
+              dominate.
+            </p>
+            <div class="ft-soc">
+              <a class="fts" href="#"><i class="fab fa-instagram"></i></a><a class="fts" href="#"><i
+                  class="fab fa-linkedin-in"></i></a><a class="fts" href="#"><i class="fab fa-twitter"></i></a><a
+                class="fts" href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="ft-col">
+            <h5>Services</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Development</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Web Design</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Social Media</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('services');
+                      return false;
+                    ">Video Editing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Company</h5>
+            <ul>
+              <li>
+                <a href="#" onclick="
+                      goPage('about');
+                      return false;
+                    ">About Us</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('portfolio');
+                      return false;
+                    ">Portfolio</a>
+              </li>
+              <li>
+                <a href="#" onclick="
+                      goPage('contact');
+                      return false;
+                    ">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="ft-col">
+            <h5>Contact</h5>
+            <ul>
+              <li>
+                <a href="mailto:kvikrant543@gmail.com">kvikrant543@gmail.com</a>
+              </li>
+              <li><a href="#">+91 98765 43210</a></li>
+              <li><a href="#">Uttrakhand, India</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="ft-bottom">
+          <p class="ft-copy">© 2026 Codex-Digital · ALL RIGHTS RESERVED</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <!-- /app -->
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i><span id="tMsg">Done!</span>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
